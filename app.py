@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 srv = Flask(__name__)
 
@@ -17,6 +17,12 @@ def get_sobre():
 @srv.route("/contato")
 def get_contato():
     return render_template("contato.html",nome_pagina="Contato")
+
+@srv.route("/deixar-recado", methods=['POST'])
+def deixar_recado():
+    recado = request.form["recado"]
+    print(f"Log: recado = {recado}")
+    return render_template("recado-recebido.html")
 
 
 if __name__ == "__main__":
