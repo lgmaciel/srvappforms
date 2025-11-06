@@ -1,0 +1,10 @@
+{%extends "base.html"%}
+{%block main%}
+<article>
+    {{lipsum(n=1, html=True,min=10, max=50)}}
+</article>
+
+<article>
+    {{lipsum(n=2, html=True,min=10, max=50)}}
+</article>
+{%endblock%}
