@@ -1,8 +1,8 @@
 {%extends "base.html"%}
 {%block main%}
-<form>
+<form action="/deixar-recado" method="post">
     <label>Recado:</label>
-    <input type="text">
+    <input type="text" name="recado">
     <input type="submit" value="Deixar recado">
 </form>
 {%endblock%}
